@@ -21,6 +21,7 @@ class MyStack{
             q.add(q.remove());
         }
         int top = q.peek();
+        q.add(q.remove());
         return top;
     }
 }
